@@ -287,3 +287,4 @@ li + li { margin-top: .3em; }
 /* Public work-in-progress build: content awaiting review */
 .in-review { color: var(--muted); font-style: italic; }
 .in-review-box { min-height: 5rem; }
+.badge--dev { color: var(--accent); background: var(--accent-soft); }
