@@ -502,3 +502,30 @@ li + li { margin-top: .3em; }
   .transfer__branches .transfer__node + .transfer__node::before { content: "In parallel" / ""; position: absolute; left: 50%; top: -1.65rem; transform: translateX(-50%);
     font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
 }
+
+/* 16. Location tracking case study (Garden Crew Clock) ---------------------- */
+.lead-line { font-size: 1.08rem; }
+.status-note { font-size: .92rem; color: var(--muted); }
+.status-note .badge { margin-right: .35rem; vertical-align: middle; }
+.tech-grid { list-style: none; padding: 0; margin: .75rem 0 1rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }
+.tech-grid > li { margin: 0; display: flex; flex-direction: column; gap: .35rem; padding: .85rem .95rem; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); min-width: 0; }
+.tech-grid h4 { margin: 0; font-size: .98rem; }
+.tech-grid p { margin: 0; font-size: .9rem; color: var(--muted); flex: 1; }
+.tech-grid .metric__tag { margin-top: .2rem; }
+@media (max-width: 1100px) { .tech-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .tech-grid { grid-template-columns: minmax(0, 1fr); } }
+.edge-arch { display: flex; flex-direction: column; align-items: stretch; }
+.edge-arch__tier { border: 1px solid var(--border); border-radius: 8px; padding: .75rem .9rem; background: var(--bg); }
+.edge-arch__tier--edge { border: 2px solid var(--accent); background: var(--accent-soft); }
+.edge-arch__tier--cloud { background: var(--surface-2); }
+.edge-arch__title { margin: 0 0 .5rem; font-weight: 700; font-size: .95rem; }
+.edge-arch__tier .mini-flow { margin: .2rem 0 0; }
+.edge-arch__arrow { margin: 0; padding: .35rem 0 .35rem 1.6rem; position: relative; font-size: .8rem; color: var(--muted); }
+.edge-arch__arrow::before { content: "↓"; position: absolute; left: .45rem; top: 50%; transform: translateY(-50%); font-size: 1.1rem; color: var(--accent); }
+.chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.chips li { margin: 0; font-size: .85rem; padding: .2rem .6rem; border: 1px solid var(--border); border-radius: 999px; background: var(--bg); }
+.principle-callout p { font-size: 1.05rem; }
+.result-split > .chart { min-width: 0; }
+#location-tracking .result-split { grid-template-columns: minmax(0, 1fr); gap: .4rem; }
+#location-tracking .hbar__row { grid-template-columns: 15rem minmax(0, 1fr) 7.5rem; }
+@media (max-width: 600px) { #location-tracking .hbar__row { grid-template-columns: minmax(0, 1fr) 7.5rem; } }
