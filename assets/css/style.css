@@ -529,3 +529,10 @@ li + li { margin-top: .3em; }
 #location-tracking .result-split { grid-template-columns: minmax(0, 1fr); gap: .4rem; }
 #location-tracking .hbar__row { grid-template-columns: 15rem minmax(0, 1fr) 7.5rem; }
 @media (max-width: 600px) { #location-tracking .hbar__row { grid-template-columns: minmax(0, 1fr) 7.5rem; } }
+.transform { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: .75rem; align-items: stretch; margin: .75rem 0 1rem; }
+.transform__col { border: 1px solid var(--border); border-radius: 8px; padding: .8rem .95rem; background: var(--surface); }
+.transform__col--to { border: 2px solid var(--accent); background: var(--accent-soft); }
+.transform__label { margin: 0 0 .4rem; font-weight: 700; }
+.transform__col ul { margin: 0; padding-left: 1.1rem; font-size: .92rem; }
+.transform__arrow { margin: 0; align-self: center; font-size: 1.6rem; color: var(--accent); }
+@media (max-width: 760px) { .transform { grid-template-columns: minmax(0, 1fr); } .transform__arrow { justify-self: center; transform: rotate(90deg); } }
